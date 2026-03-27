@@ -1,0 +1,267 @@
+body {
+    background: linear-gradient(135deg, #1e1e2e, #2a2d3a); 
+    font-family: 'Inter', sans-serif; 
+    color: #e0e0e0; 
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+.input-form {
+    background-color: #3a3f51; 
+    padding: 2em;
+    width: 35%;
+    margin: 3em auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3); 
+    border: 1px solid #555555; 
+}
+
+input {
+    display: block;
+    width: 95%;
+    margin: 0.5em auto;
+    margin-top: 0em;
+    padding: 0.75em 0.2em;
+    border-radius: 6px;
+    border: 1px solid #777777;
+    background-color: #4a4f63; 
+    color: #e0e0e0; 
+}
+
+label {
+    font-size: 0.9em;
+    color: #c0c0c0; 
+    font-weight: 500;
+}
+
+input[type='submit'] {
+    width: 100%;
+    background-color: #4caf50; 
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 0.75em;
+    font-weight: 600;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+input[type='submit']:hover {
+    background-color: #45a049;
+    transform: translateY(-1px);
+}
+
+.navbar {
+    width: 100%;
+    background-color: #0f1419; 
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+    padding: 0.5em 0;
+}
+
+.right-link {
+    display: inline-block;
+    width: 20%;
+    margin: 0px;
+    margin-left: auto;
+}
+
+.right-link li {
+    display: inline-block;
+    padding: 1em 0.5em;
+}
+
+.right-link a {
+    text-decoration: none;
+    color: #b0c4de; 
+    font-family: 'Inter', sans-serif; 
+    padding: 0.75em 1em;
+    border-radius: 6px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.right-link a:hover {
+    background-color: #2c3e50; 
+    color: #ffffff;
+}
+
+.right-link a:active {
+    background-color: #1a252f;
+}
+
+/*--ssss--*/
+.left-link {
+    display: inline-block;
+    width: 65%;
+    margin: 0px;
+    margin-left: auto;
+}
+
+.left-link li {
+    display: inline-block;
+    padding: 1em 0.5em;
+}
+
+.left-link a {
+    text-decoration: none;
+    color: #b0c4de; 
+    font-family: 'Inter', sans-serif; 
+    padding: 0.75em 1em;
+    border-radius: 6px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.left-link a:hover {
+    background-color: #2c3e50; 
+    color: #ffffff;
+}
+
+.left-link a:active {
+    background-color: #1a252f;
+}
+
+#logo {
+    background-image: url('../res/Mythic.png');
+    background-size: 75%;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 120px;
+    height: 60px;
+}
+
+/*--ssss--*/
+.alert {
+    text-align: center;
+    font-size: 18px;
+    color: #ff6b6b; 
+    font-weight: bold;
+    margin: 1em 0;
+    padding: 0.75em;
+    border: 2px solid #ff6b6b;
+    border-radius: 8px;
+    background-color: rgba(255, 107, 107, 0.1); 
+}
+
+.title {
+    text-align: center;
+    color: #87ceeb; 
+    font-weight: bold;
+    font-size: 1.5em;
+    font-family: 'Poppins', sans-serif;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5); 
+}
+
+/*BANNER*/
+.container{
+    background-color: #2f334e;
+    min-height: 40vh;
+    position: relative;
+    border-radius: 10px;
+    width: 80%;
+    margin: 1em auto;
+    overflow: hidden;
+    box-shadow: 2px 2px 5px 0px #00002255;
+}
+
+.banner{
+    background-image: url('../res/bg.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 35vh;
+}
+
+.pro-pic{
+    background-image: url('../res/profile.jpg');
+    background-size: cover;
+    width: 20vh;
+    height: 20vh;
+    position: absolute;
+    top: 10vh;
+    left: 10vh;
+    background-color: #fff;
+    border-radius: 50%;
+    box-shadow: 2px 2px 5px 0px #00002255;
+}
+
+.banner-name{
+    font-size: 2em;
+    color: #fff;
+    position: absolute;
+    top: 15vh;
+    left: 35vh;
+}
+
+/*POST */
+.post-container{
+    width: 80%;
+    margin: 2em auto;
+    margin-top: 5vh;
+}
+
+#post-form{
+    width: 80%;
+    margin: 0px auto;
+}
+
+#post-text{
+    width: 100%;
+    display: inline-block;
+    margin: .5em auto;
+    box-sizing: border-box;
+    resize: none;
+    border-radius: 15px;
+    padding: 2em;
+    height: 6em;
+}
+
+#post-btn {
+    background-color: #e4759d;
+}
+
+.post {
+    width: 90%;
+    margin: 1em auto;
+    padding: .5em;
+    border: solid .5px #002255;
+    border-radius: 15px;
+    box-shadow: 2px 2px 5px 0px #00002255;
+    background-color: #e4759d;
+    color: #d0f0ff;
+    
+}
+
+.account-name {
+    font-weight: bold;
+}
+
+.post-text {
+    padding: 1em;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
